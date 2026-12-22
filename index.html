@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko" data-card="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>내 비밀 서랍 | 비밀 편지를 맡은 회사의 서랍 이야기</title>
+<meta name="description" content="오늘 보낸 비밀 편지, 10년 뒤에도 우리만 볼 수 있을까요? 2분짜리 이야기와 질문 5개로 우리 회사 서랍을 점검하고 서랍 카드를 받아보세요.">
+<meta name="theme-color" content="#CFE6FF">
+<!--BASE-->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="내 비밀 서랍">
+<meta property="og:title" content="오늘 보낸 비밀 편지, 10년 뒤에도 우리만 볼 수 있을까요?">
+<meta property="og:description" content="2분짜리 이야기와 질문 5개로 우리 회사 서랍 카드를 받아보세요.">
+<meta property="og:image" content="https://snowd-zk.github.io/secret-drawer/assets/og/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://snowd-zk.github.io/secret-drawer/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gowun+Dodum&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-time="morning">
+<a class="skip" href="#stage">본문으로 건너뛰기</a>
+
+<header class="top">
+  <button type="button" class="brand" data-act="go" data-to="hook"><i aria-hidden="true"></i>내 비밀 서랍</button>
+  <div class="road" id="road" role="img" aria-label="자물쇠 교체까지 4단계">
+    <span class="road__line" aria-hidden="true"><i id="roadfill"></i></span>
+    <span class="road__dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span class="road__lock" id="roadlock" aria-hidden="true"><svg viewBox="-12 -13 24 26" focusable="false"><path d="M-5 -2V-6a5 5 0 0 1 10 0v4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><rect x="-8" y="-2" width="16" height="12" rx="3" fill="currentColor"/></svg></span>
+    <span class="road__ticks" id="roadticks" aria-hidden="true"><span>비밀</span><span>자물쇠</span><span>점검</span><span>교체</span></span>
+  </div>
+</header>
+
+<main id="stage" tabindex="-1"></main>
+
+<footer class="foot">
+  <p class="foot__line">
+    <span>기준일 <span id="asof">2026-12-18</span></span>
+    <span>만든 곳 <a id="maker" href="https://zkrypto.com/" target="_blank" rel="noopener">지크립토</a></span>
+    <button type="button" class="foot__motion" id="motion" data-act="motion">움직임 끄기</button>
+  </p>
+  <details>
+    <summary>자료 출처와 개인정보</summary>
+    <ul>
+      <li>미국 국립표준기술연구소(NIST) 양자내성암호 표준: <a href="https://csrc.nist.gov/pubs/fips/203/final" target="_blank" rel="noopener">FIPS 203 (ML-KEM)</a>, <a href="https://csrc.nist.gov/pubs/fips/204/final" target="_blank" rel="noopener">FIPS 204 (ML-DSA)</a>, <a href="https://csrc.nist.gov/pubs/fips/205/final" target="_blank" rel="noopener">FIPS 205 (SLH-DSA)</a></li>
+      <li>한국형 양자내성암호(KpqC) 공모전 선정 알고리즘</li>
+      <li>질문의 답은 이 브라우저 탭 안에서만 쓰고 서버로 보내지 않아요. 카드 이미지도 이 기기에서 만들어요.</li>
+      <li>움직임을 켜거나 끈 선택만 이 브라우저에 기억해요.</li>
+    </ul>
+  </details>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="nojs">
+    <h1>오늘 보낸 비밀 편지, 10년 뒤에도 우리만 볼 수 있을까요?</h1>
+    <p>편지는 받는 사람에게만 가지 않아요. 편지를 나른 회사의 서랍에도 남아요. 비밀이 자물쇠보다 오래 살아야 하면, 자물쇠를 먼저 바꿔요.</p>
+    <p>이 체험은 자바스크립트를 켜야 볼 수 있어요.</p>
+  </div>
+</noscript>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/content.js"></script>
+<script src="assets/js/illust.js"></script>
+<script src="assets/js/card.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
